@@ -8,8 +8,9 @@ Na het gesprek hebben wij gelijk een debriefing geschreven op basis van de brief
 ## Dinsdag 19 mei
 Vandaag hadden we aan het einde van de dag met Joost afgesproken om de debriefing door te nemen. Zo hadden wij nog even tijd om wat dingen te onderzoeken om te kijken waar mogelijke knelpunten, uitdagingen liggen. Op basis daarvan hebben we de debriefing nog even kort aangepast.
 
+Verder ben ik bezig geweest met het optuigen van de OAUTH flow die doorlopen moet worden om in te kunnen loggen bij Spotify. Dit is nodig om gebruiker specifieke data op te kunnen halen van Spotify. Ik ben begonnen bij een voorbeeld van Spotify zelf waarin zij uitleggen wat er grofweg gebeurt. Daarna hebben we dat getweakt en omgevormd naar wat wij nodig hebben.
 
-OAUTH flow doorlopen. Gebruik gemaakt van een voorbeeld. Dat gaandeweg omgevormd naar wat wij nodig hebben.
+Toen hebben we de debriefing doorgesproken met Joost en nog wat vragen gesteld. Het is bij een debriefing belangrijk om ook aan te geven wat we vooral niet doen. Niet om bot over te komen, maar om aan te geven dat wij ons daar niet mee bezig gaan of kunnen houden de aankomende 5 weken. Het is lastig om te bedenken wat we allemaal niet gaan doen. Er zijn zo gigantisch veel dingen zijn die buiten de scope vallen van dit project nu, dat het moeilijk is om te beslissen wat handig voor Joost is om te lezen. Daarom hebben we ervoor gekozen om wat punten op te schrijven die wel met dit project tee
 
 ## Woensdag 20 mei
 Woensdag ben ik aan de slag gegaan met de
