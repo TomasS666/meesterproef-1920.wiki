@@ -30,3 +30,27 @@ Blijf progressive enhancement, accesability in gedachten houden (wat wij wel doe
 ## Donderdag 28
 Feedback Design review
 Grouping, kleur, kleurpallet, transparantie, (nabijheid is juist het probleem), dus 
+
+
+
+## Vrijdag 12 juni
+Vandaag ben ik aan de slag gegaan met het analyseren van kleuren in een afbeelding. Ik had een tijd geleden zelf een klein experiment gedaan waarbij ik de prominente kleur middels een package uit de afbeelding data kon halen.
+
+Dit gebeurde server-side. Want je moet de afbeelding kunnen uitlezen. Tot ik erachter kwam dat het ook eventueel mogelijkheden zijn via de client.
+
+Ik dacht, wanneer is het nodig om de albumcover kleur te weten? Op het moment dat er een huidig gespeeld nummer is en op het moment dat deze wordt geüpdate. Dan zouden we de albumcover kleur kunnen berekenen.
+
+Wanneer en hoe updaten we de data? Middels een interval die eens in de zoveel tijd een call doet naar onze API, die doet een call naar Redis en naar de spotify/now-playing endpoint en de response met hetzelfde nummer met progress of een nieuw nummer wordt teruggestuurd.
+
+Maar als we continu een nieuwe request en een response hebben, willen we niet elke keer ook nog: 
+1. Afbeelding request doen en readstream naar writestream
+2. Afbeelding uitlezen
+3. Analyse
+4. Swatches filteren
+5. Prominente kleur terug sturen
+
+dit doen we liever alleen op het moment dat het nummer wijzigt.
+
+We hebben overwogen om te kijken of we niet de Redis cache kunnen terug sturen als het nummer nog hetzelfde nummer is, maar dat kan weer problemen veroorzaken bij het ophalen van de status, de progressie in milliseconden etc.
+
+Wat is dan de oplossing? Altijd de nieuwe data terugsturen? 
