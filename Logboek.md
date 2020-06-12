@@ -54,3 +54,25 @@ dit doen we liever alleen op het moment dat het nummer wijzigt.
 We hebben overwogen om te kijken of we niet de Redis cache kunnen terug sturen als het nummer nog hetzelfde nummer is, maar dat kan weer problemen veroorzaken bij het ophalen van de status, de progressie in milliseconden etc.
 
 Wat is dan de oplossing? Altijd de nieuwe data terugsturen? 
+
+
+
+
+
+## Feedback laatste week Joost en de reviews
+### Joost
+* Search laat wat meer zien, in elk geval waar je bent
+* Haal schermpjes met verbinden weg, wil rechstreeks naar search toe gaan
+* Marges en dergelijke stijl rechttrekken en fine-tunen, XD bestand krijgen we nog voor de details
+* 
+### Koop design review
+* Duidelijk maken waar de gebruiker is in een verhaal
+* Misschien eerst naar de detail-pagina en vervolgens de keuze geven om af te spelen of niet (maar dat doen we nu bewust niet, omdat het 1. op Spotify moet lijken en het dat nu doet, Joost daar juist tevreden mee is en nog belangrijker: omdat het qua UX een klik scheelt, het juist de bedoeling is dat je iets kunt aanzetten zonder gelijk naar een detailpagina te gaan (om casual door te kunnen browsen) en pas naar de detailpagina te gaan op het moment dat je meer informatie wilt weten / tevreden bent / geïnteresseerd bent in het nummer of vanuit daar verder te kunnen browsen.
+* Aangeven wat je kunt doen op een pagina
+
+### Janno
+Ik zat met een aantal vragen, maar de meest brandende ging over de manier waarop we Spotify continu "callen" om de data die omgaat in onze app een soort van real-time up-to-date te houden.
+
+Het voelt niet zo clean om bij voorbaat een call te doen en vervolgens om de zoveel seconden die state bij te werken. Maar bepaalde voorbeelden en Spotify zelf geven weer aan dat met misschien wel de way to go is op dit moment.
+Ik vertelde Janno dat de Spotify SDK nog een beta status heeft. Janno vertelde dat ik nog kon kijken of ik eventueel iets met een socket kon doen als het qua tijd niet teveel werd en belangrijker: of Spotify in deze fase dat soort verbindingen ondersteund. 
+
